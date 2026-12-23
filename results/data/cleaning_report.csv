@@ -1,0 +1,4 @@
+step,rows_left,rows_removed
+Raw FedInvest prices,33671,0
+Drop TIPS and floating-rate notes,29302,4369
+Drop bonds close to maturity,23303,5999

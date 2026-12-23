@@ -1,0 +1,29 @@
+{
+    "validated_at_utc": "2026-12-23T17:31:54.016368+00:00",
+    "sampling": {
+        "original_sample_reproduced": true,
+        "date_roles": 90,
+        "unique_dates": 81,
+        "date_pairs": 45
+    },
+    "fedinvest": {
+        "files": 81,
+        "raw_rows": 33671
+    },
+    "auctions": {
+        "rows": 10000,
+        "unique_cusips": 4478,
+        "sha256": "82ba658ca12b4c3e40e67b6afe0e09652901513318a9c67a1eb15abbdb0bb280"
+    },
+    "treasury_yields": {
+        "rows": 9222,
+        "sha256": "6b7a79183754be6e06efa75258194a40b62f8118996a5f00d89b1af797583077"
+    },
+    "coverage": {
+        "sample_dates_covered": 81,
+        "raw_fedinvest_cusips": 1139,
+        "matched_cusips": 1139,
+        "unmatched_cusips": 0,
+        "date_pair_discrepancies": []
+    }
+}

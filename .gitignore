@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+# Backups made while cleaning the code (delete before submitting)
+_originals/

@@ -1,0 +1,14 @@
+\begin{tabular}{llr}
+\toprule
+Model & Most common choice & Share of choices (\%) \\
+\midrule
+NS & tau1 = 3.0 & 27 \\
+NSS & tau1 = 1.0, tau2 = 15.0 & 24 \\
+GP-1D & kernel\_name = matern32 & 66 \\
+GP-3D & kernel\_name = matern32 & 82 \\
+RF-1D & max\_depth = 10, min\_samples\_leaf = 1 & 46 \\
+RF-3D & max\_depth = None, min\_samples\_leaf = 1 & 52 \\
+GB-1D & learning\_rate = 0.05, max\_depth = 2, n\_estimators = 200 & 32 \\
+GB-3D & learning\_rate = 0.05, max\_depth = 3, n\_estimators = 200 & 46 \\
+\bottomrule
+\end{tabular}
