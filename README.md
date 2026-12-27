@@ -1,7 +1,7 @@
-# Predicting hidden US Treasury yields: Gaussian processes against the standard yield curve
+# Machine Learning for US Treasury Yield Estimation: Accuracy, Uncertainty, and Mispricing
 
 When some US Treasury bonds are hidden, can a Gaussian process predict their yields better than the standard
-Nelson–Siegel–Svensson curve, and can we trust what it says about its own uncertainty? This project compares eight models
+Nelson–Siegel–Svensson curve, and can its own uncertainty be trusted? This project compares eight models
 on 45 trading days from calm, rate-hiking and stress periods (2017–2023), checks the results against market states found
 by clustering, and tests whether the gaps between actual and predicted yields close the next day.
 
@@ -9,7 +9,7 @@ Semester project, Advanced Data Analytics, HEC Lausanne, autumn 2026. Author: Cl
 
 ## Installation
 
-Python 3.14 is required.
+Python 3.14 is required (https://www.python.org/downloads/).
 
 ```bash
 python3.14 -m venv .venv
@@ -105,5 +105,6 @@ day, which gives 81 different days. The draw is in `data/design/sample_dates.csv
 
 ## Tools and code by others
 
-The code was written with the help of OpenAI ChatGPT and Claude (Anthropic); each file says which. The appendix of the
+The code was written with the help of OpenAI ChatGPT and Claude (Anthropic); each file says which. The author supervised
+all the work, made the final decisions, and is responsible for the code and the results. The appendix of the
 paper lists every tool and what it was used for.
