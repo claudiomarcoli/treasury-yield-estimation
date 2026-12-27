@@ -19,5 +19,6 @@ __pycache__/
 # Credentials
 .env
 .env.*
-# Backups made while cleaning the code (delete before submitting)
+
+# Local backups
 _originals/
