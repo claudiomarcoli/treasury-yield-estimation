@@ -8,7 +8,7 @@ by clustering, and tests whether the gaps between actual and predicted yields cl
 Semester project, Advanced Data Analytics, HEC Lausanne, autumn 2026. Author: Claudio Marcoli.
 
 - **Paper:** [paper.pdf](paper.pdf)
-- **Recording:** [video presentation, about 14 minutes](https://drive.google.com/file/d/1rrY3QD1BOTGreHm5gzLeLW512Xa0_1in/view?usp=share_link)
+- **Recording:** [video presentation](https://drive.google.com/file/d/1rrY3QD1BOTGreHm5gzLeLW512Xa0_1in/view?usp=share_link)
 
 ## Installation
 
