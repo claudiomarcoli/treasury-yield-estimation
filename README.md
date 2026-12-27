@@ -108,5 +108,4 @@ day, which gives 81 different days. The draw is in `data/design/sample_dates.csv
 
 ## Tools and code by others
 
-The code was written with the help of OpenAI ChatGPT and Claude (Anthropic); each file says which. The author supervised
-all the work, made the final decisions, and is responsible for the code and the results. 
+OpenAI ChatGPT and Claude (Anthropic) helped write, revise, and check the project’s code and documentation. The code and notebooks identify AI assistance where used, and the paper’s appendix describes each tool’s role in more detail. The author chose the research question, made the final design and modelling decisions, and takes responsibility for the code and results.
