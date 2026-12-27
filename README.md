@@ -7,6 +7,9 @@ by clustering, and tests whether the gaps between actual and predicted yields cl
 
 Semester project, Advanced Data Analytics, HEC Lausanne, autumn 2026. Author: Claudio Marcoli.
 
+- **Paper:** [paper.pdf](paper.pdf)
+- **Recording:** [video presentation, about 14 minutes](https://drive.google.com/file/d/1rrY3QD1BOTGreHm5gzLeLW512Xa0_1in/view?usp=share_link)
+
 ## Installation
 
 Python 3.14 is required (https://www.python.org/downloads/).
@@ -106,5 +109,4 @@ day, which gives 81 different days. The draw is in `data/design/sample_dates.csv
 ## Tools and code by others
 
 The code was written with the help of OpenAI ChatGPT and Claude (Anthropic); each file says which. The author supervised
-all the work, made the final decisions, and is responsible for the code and the results. The appendix of the
-paper lists every tool and what it was used for.
+all the work, made the final decisions, and is responsible for the code and the results. 
