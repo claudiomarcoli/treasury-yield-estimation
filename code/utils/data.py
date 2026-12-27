@@ -359,7 +359,7 @@ def download_auctions(page_size=1000):
 # ============================================================
 
 def check_robots(url):
-    """Verify that the Treasury XML route allows our client."""
+    """Verify that the Treasury XML route allows this client."""
 
     robots_url = TREASURY_BASE_URL + "/robots.txt"
 

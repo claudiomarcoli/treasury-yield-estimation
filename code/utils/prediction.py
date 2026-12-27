@@ -30,8 +30,8 @@ def predict_hidden(day, hidden_group, model_name, params):
 
     model = make_model(model_name, params)
     with warnings.catch_warnings():
-        # Gaussian processes warn when a length scale reaches its upper limit:
-        # it only means that this input does not matter on this day.
+        # Gaussian processes warn when a length scale reaches its upper limit.
+        # This happens for age and coupon: their effect is then very smooth, close to linear.
         warnings.simplefilter("ignore", ConvergenceWarning)
         model.fit(X_visible, y_visible)
     predicted, std = predict_model(model, model_name, X_hidden)
